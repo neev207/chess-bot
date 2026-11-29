@@ -77,6 +77,11 @@ Findings:
 
 Figures are saved in `results/`. The full write-up (methods, results, limitations) is in `report.pdf`.
 
+### Example games against a human
+
+Two illustrative games between the bot and a human player (not a rating test) are in the `games/` folder as
+PGN files, which any chess viewer can open. The bot played at search depth 3.
+
 ## Quick start
 
 ```bash
@@ -134,6 +139,7 @@ chessbot/
   training.py    Texel-style training loop (numpy)
   book.py        opening book (built by scripts/build_book.py)
   uci.py         UCI protocol, so the engine runs in chess GUIs
+games/           example games (PGN) played against a human
 scripts/         one script per experiment / pipeline step
 tests/           unit tests
 ```
