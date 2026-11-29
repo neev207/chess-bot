@@ -27,6 +27,7 @@ A small chess engine written in Python on top of [`python-chess`](https://python
 | RQ2b: learned vs material, equal depth (3), 60 games (30 random openings, colours swapped) | +55 =4 -1, score 95.0%, Elo diff +512 (95% CI +392 to +913) |
 | Extra: quiescence search on vs off (material eval, depth 3), 40 games (20 openings, colours swapped) | +20 =17 -3, score 71.2%, Elo diff +158 (95% CI +81 to +253) |
 | RQ3: Elo gain per ply (learned eval, 20 games per step, 10 openings, colours swapped) | d2 vs d1: +15 =4 -1, Elo +301 (95% CI +168 to +638); d3 vs d2: +16 =1 -3, Elo +269 (95% CI +117 to +771); depth 4 not run |
+| Strength vs Stockfish (Elo-limited 1320 and 1500; learned eval, depth 3, no book; 70 games) | 57.5% and 48.0%; about 1,455 on Stockfish's Elo scale (approx. 95% CI 1,370 to 1,540). Not a FIDE or Lichess rating |
 
 ### Does a stricter rating filter help? (1500+ vs 1700+ training data)
 
