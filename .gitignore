@@ -4,6 +4,6 @@ __pycache__/
 data/*.pgn
 data/*.zst
 data/*.npz
-webapp
-stockfish
+webapp/
+stockfish/
 .pytest_cache/
