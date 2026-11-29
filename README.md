@@ -79,8 +79,15 @@ Figures are saved in `results/`. The full write-up (methods, results, limitation
 
 ### Example games against a human
 
-Two illustrative games between the bot and a human player (not a rating test) are in the `games/` folder as
-PGN files, which any chess viewer can open. The bot played at search depth 3 without the opening book out of which it won 1 match and lost the other.
+Two illustrative games, with the bot as Black, are in the `games/` folder as PGN files that any chess viewer
+can open:
+
+| Opponent | Result |
+|---|---|
+| Human, about 2250 on chess.com | Bot lost (checkmated on move 37) |
+| Friend, about 2000 on chess.com | Bot won (checkmate on move 41) |
+
+Two games are an anecdote, not a rating measurement; the strength estimate is the Stockfish test above.
 
 ## Quick start
 
