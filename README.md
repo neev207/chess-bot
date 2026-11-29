@@ -84,8 +84,28 @@ python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python -m pytest -q                # all tests should pass
-python scripts/play_cli.py --depth 3   # play against it
+python scripts/play_cli.py --eval models/learned_pst.npy --depth 3   # play against it in the terminal
 ```
+
+### Opening book (optional)
+
+```bash
+python scripts/build_book.py data/<lichess file>.pgn.zst --min-elo 1700 --out models/book.json
+python scripts/play_cli.py --eval models/learned_pst.npy --depth 3 --no-book   # play without the book
+```
+
+`play_cli.py` uses `models/book.json` automatically if it exists. The book lists moves played at least 5 times in
+the first 16 plies of games between players rated 1700+, and the engine picks among them in proportion to how
+often they were played. It is **off in every experiment and match** (add `book=models/book.json` to an engine
+spec to turn it on), so reported strength measures search and evaluation only.
+
+### Strength against Stockfish
+
+```bash
+python scripts/play_stockfish.py --stockfish <path to stockfish.exe> --eval models/learned_pst.npy --depth 3 --pairs 10 --sf-elo 1320
+```
+
+Results are reported on Stockfish's own Elo scale, not as a human rating (see the report, section 4.5).
 
 ### Reproduce the experiments
 
@@ -112,6 +132,7 @@ chessbot/
   stats.py       Elo difference + 95% confidence interval
   data.py        PGN -> labelled training positions
   training.py    Texel-style training loop (numpy)
+  book.py        opening book (built by scripts/build_book.py)
   uci.py         UCI protocol, so the engine runs in chess GUIs
 scripts/         one script per experiment / pipeline step
 tests/           unit tests
