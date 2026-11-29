@@ -1,0 +1,10 @@
+[Event "Casual game: human vs chess bot"]
+[Site "Local"]
+[Date "2026.11.??"]
+[Round "-"]
+[White "Friend (about 2000 on chess.com)"]
+[Black "Chess bot (learned evaluation, depth 3)"]
+[Result "0-1"]
+[Annotator "Bot won; checkmate on move 41"]
+
+1. d4 Nf6 2. g3 Rg8 3. Bg2 d5 4. Nf3 a5 5. O-O Ra6 6. c4 Nc6 7. Qa4 Be6 8. Ne5 Bd7 9. cxd5 Nxe5 10. Qb3 Neg4 11. Qxb7 Rb6 12. Qa7 Bb5 13. Qxa5 Bxe2 14. Re1 Ra6 15. Qc5 e6 16. Qc3 Bb5 17. h3 Nh6 18. Bxh6 gxh6 19. Nd2 Nxd5 20. Bxd5 Qxd5 21. Qxc7 Be7 22. Qb8+ Bd8 23. Re5 Rb6 24. Rxd5 Rxb8 25. Rc5 Bd3 26. b3 Bb6 27. Rh5 Bxd4 28. Rd1 Be2 29. Nf3 Bxd1 30. Nxd4 Bxh5 31. Nc6 Rb6 32. Nd4 e5 33. Nc2 e4 34. Nd4 Rg5 35. a4 Ra5 36. Ne2 Bxe2 37. Kg2 Rxb3 38. g4 Rxa4 39. f3 Bxf3+ 40. Kf2 Ra2+ 41. Ke1 Rb1# 0-1
