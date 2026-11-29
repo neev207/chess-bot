@@ -80,7 +80,7 @@ Figures are saved in `results/`. The full write-up (methods, results, limitation
 ### Example games against a human
 
 Two illustrative games between the bot and a human player (not a rating test) are in the `games/` folder as
-PGN files, which any chess viewer can open. The bot played at search depth 3.
+PGN files, which any chess viewer can open. The bot played at search depth 3 without the opening book out of which it won 1 match and lost the other.
 
 ## Quick start
 
